@@ -1,5 +1,5 @@
 {% set name = "kornia-rs" %}
-{% set version = "0.2.0" %}
+{% set version = "0.2.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/kornia/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: 9d0bed5a89db74c5faf3cfc191427f40c71bb27973c8e8dac60662253cd0b422
+  sha256: fe2abb63eea4bf03ff466a349fda1572ba8a23232317b448120cb0ce6f5bc451
 
 build:
-  number: 1
+  number: 0
 
 requirements:
   build:
